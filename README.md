@@ -1,2 +1,2 @@
-# VSFuse-TMM
+# VSFuse
 Official implementation of VSFuse (IEEE TMM)
